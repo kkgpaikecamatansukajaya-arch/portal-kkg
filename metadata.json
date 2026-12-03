@@ -1,0 +1,6 @@
+{
+  "name": "EduSync",
+  "description": "Aplikasi pendidikan Android & Web Admin terintegrasi Supabase Cloud dengan sinkronisasi Realtime dan dukungan offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

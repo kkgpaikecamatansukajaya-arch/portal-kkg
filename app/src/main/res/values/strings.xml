@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">EduSync</string>
+    <string name="app_tagline">Platform Sekolah &amp; Pembelajaran Cloud</string>
+    <string name="login_title">Masuk ke EduSync</string>
+    <string name="register_title">Daftar Akun Baru</string>
+    <string name="sync_status_online">Terhubung Realtime</string>
+    <string name="sync_status_offline">Mode Offline (Antrean Lokal)</string>
+    <string name="sync_status_syncing">Menyinkronkan data…</string>
+    <string name="sync_conflict_banner">Terdapat konflik sinkronisasi data</string>
+    <string name="missing_key_notice">Kunci Supabase Publishable Key belum dikonfigurasi di AI Studio Secrets (SUPABASE_PUBLISHABLE_KEY). Aplikasi berjalan dalam mode cache lokal.</string>
+</resources>
